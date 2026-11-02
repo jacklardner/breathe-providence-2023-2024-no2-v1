@@ -6,6 +6,4 @@ Providence low cost air sensor network. Final and cleaned data folders can be
 emptied of their csv's (but not the folder structure!) and the main notebook can
 be run to produce the final datasets.
 
-Please see the attached PDF to describe the calibration process in more detail
-and why certain design decisions were made in this calibration process (to be
-added).
+Please see writeup.pdf for more details.
