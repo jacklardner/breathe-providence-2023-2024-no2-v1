@@ -1741,6 +1741,7 @@ datetime_utc,rsd_percent,regime
 2024-09-18 00:00:00,1.436,at_or_below_20ppb
 2024-09-18 17:00:00,1.506,at_or_below_20ppb
 2024-09-18 18:00:00,1.348,at_or_below_20ppb
+2024-09-18 19:00:00,1.514,at_or_below_20ppb
 2024-09-18 20:00:00,1.247,at_or_below_20ppb
 2024-09-18 21:00:00,1.249,at_or_below_20ppb
 2024-09-18 22:00:00,1.234,at_or_below_20ppb
@@ -2588,13 +2589,12 @@ datetime_utc,rsd_percent,regime
 2024-11-19 22:00:00,2.17,above_20ppb
 2024-11-20 22:00:00,1.064,at_or_below_20ppb
 2024-11-20 23:00:00,1.235,at_or_below_20ppb
-2024-11-21 04:00:00,1.434,at_or_below_20ppb
-2024-11-21 05:00:00,1.415,at_or_below_20ppb
-2024-11-21 06:00:00,1.511,at_or_below_20ppb
-2024-11-21 07:00:00,1.347,at_or_below_20ppb
-2024-11-21 08:00:00,1.366,at_or_below_20ppb
-2024-11-21 09:00:00,1.355,at_or_below_20ppb
-2024-11-21 23:00:00,1.21,at_or_below_20ppb
+2024-11-21 04:00:00,1.468,at_or_below_20ppb
+2024-11-21 05:00:00,1.446,at_or_below_20ppb
+2024-11-21 07:00:00,1.38,at_or_below_20ppb
+2024-11-21 08:00:00,1.4,at_or_below_20ppb
+2024-11-21 09:00:00,1.389,at_or_below_20ppb
+2024-11-21 23:00:00,1.223,at_or_below_20ppb
 2024-11-22 00:00:00,1.156,at_or_below_20ppb
 2024-11-22 01:00:00,1.186,at_or_below_20ppb
 2024-11-22 02:00:00,1.212,at_or_below_20ppb
